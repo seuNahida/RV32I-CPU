@@ -1,0 +1,13 @@
+# Vivado generated build & logs
+build/
+*.jou
+*.log
+*.str
+*.dmp
+*.wdb
+*.wcfg
+.Xil/
+
+# Simulation traces
+trace_*.txt
+*.vcd
